@@ -54,6 +54,61 @@ Eine kleine statische Web-App fuer Pfadfinder-Sommerlager, um Straf-Eintraege sc
   - Abgegolten: zeigt nur erledigte Eintraege
 - Daten zuruecksetzen: loescht alle lokal gespeicherten Eintraege nach Bestaetigung.
 
+## Screenshots und GIFs
+
+Die detaillierte Erfassungs-Checkliste liegt in docs/SCREENSHOT_CHECKLIST.md.
+Empfohlener Ablageort fuer Bildmaterial: docs/media/.
+
+Empfohlene Doku-Bilder fuer das Team:
+
+1. Startansicht mit Filterbereich und "Neuer Eintrag"-Button
+2. Dialog fuer neuen Eintrag (alle Pflichtfelder sichtbar)
+3. Listenansicht mit offenem und abgegoltenem Eintrag
+4. GIF fuer den kompletten Ablauf: Eintrag erstellen -> abhaken -> Filter wechseln
+
+Empfohlene Dateinamen:
+
+- screenshot-startansicht.png
+- screenshot-dialog-neuer-eintrag.png
+- screenshot-abgegolten-status.png
+- demo-eintrag-workflow.gif
+
+### Platzhalter zum direkten Einbetten
+
+Startansicht:
+
+![Startansicht](docs/media/screenshot-startansicht.png)
+
+Dialog Neuer Eintrag:
+
+![Dialog Neuer Eintrag](docs/media/screenshot-dialog-neuer-eintrag.png)
+
+Status Offen und Abgegolten:
+
+![Status Offen und Abgegolten](docs/media/screenshot-abgegolten-status.png)
+
+Workflow als GIF:
+
+![Workflow Eintrag erstellen und abhaken](docs/media/demo-eintrag-workflow.gif)
+
+Hinweis: Wenn eine Datei noch nicht vorhanden ist, bleibt in der Vorschau nur ein leerer Bildplatzhalter sichtbar. Sobald die Datei im Ordner docs/media liegt, wird sie automatisch angezeigt.
+
+## Fuer das Leiterteam
+
+Empfohlener Ablauf im Lageralltag:
+
+1. Immer direkt nach einem Vorfall einen Eintrag erfassen.
+2. Kurz und konkret formulieren: Was ist passiert, welche Strafe wurde vereinbart.
+3. Erst abhaken, wenn die Strafe wirklich abgegolten wurde.
+4. Vor der Tagesrunde den Filter "Offen" pruefen.
+5. Fuer Besprechungen bei Bedarf den aktuellen Stand kopieren/teilen.
+
+Praktische Hinweise:
+
+- Wenn mehrere Leitergeraete genutzt werden, Eintraege nur auf einem Hauptgeraet pflegen.
+- Vor Browser-Updates oder Geraetewechsel den Stand einmal exportieren.
+- Bei wichtigen Lagerdaten regelmaessig einen Text-Export als Backup ablegen.
+
 ## Hinweise
 
 - Die App speichert ausschliesslich lokal im verwendeten Browser.
