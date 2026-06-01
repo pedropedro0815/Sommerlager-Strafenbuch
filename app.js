@@ -4,7 +4,7 @@ const ENTRIES_STORAGE_KEY = "strafenbuch-entries";
 const state = {
   preferences: createInitialPreferences(),
   entries: [],
-  filter: "open"
+  filter: "all"
 };
 
 const themeModeButtonEls = Array.from(document.querySelectorAll('[data-action="theme"]'));
