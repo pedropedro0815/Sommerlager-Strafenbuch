@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1f4d40">
+  <title>Sommerlager Strafenbuch</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="bg-noise" aria-hidden="true"></div>
+
+  <header class="app-header">
+    <div class="app-header__inner">
+      <img src="Logo/logo.png" alt="Logo Pfadfinder" class="header-logo">
+      <p class="eyebrow">Sommerlager</p>
+      <h1>Strafenbuch</h1>
+      <p class="intro">Erfasse Strafen pro Gruppe, Stufe oder Sippe und hake sie ab, sobald sie abgegolten sind.</p>
+
+      <div class="preference-toolbar preference-toolbar--header" aria-label="Anzeigeoptionen">
+        <button id="themeModeButton" class="button button--secondary preference-button" type="button" data-action="theme" aria-pressed="false">
+          Design: System
+        </button>
+        <button id="contrastButton" class="button button--secondary preference-button" type="button" data-action="contrast" aria-pressed="false">
+          Kontrast: Normal
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <section class="panel" aria-labelledby="strafenliste-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Eintraege</p>
+          <h2 id="strafenliste-title">Strafenliste</h2>
+        </div>
+
+        <div class="action-buttons">
+          <button id="copyButton" class="button button--primary" type="button">Liste kopieren</button>
+          <button id="openTextViewButton" class="button button--secondary" type="button">Textansicht oeffnen</button>
+        </div>
+      </div>
+
+      <div id="copyStatus" class="copy-status" role="status" aria-live="polite"></div>
+
+      <div class="create-entry-row">
+        <button id="addEntryButton" class="button button--primary tile-plus-button" type="button" aria-label="Neuen Straf-Eintrag erstellen">
+          + Neuer Eintrag
+        </button>
+      </div>
+
+      <div class="filter-row" role="group" aria-label="Filter fuer Strafen">
+        <button class="button button--secondary filter-button" data-filter="all" type="button">Alle</button>
+        <button class="button button--secondary filter-button is-active" data-filter="open" type="button">Offen</button>
+        <button class="button button--secondary filter-button" data-filter="done" type="button">Abgegolten</button>
+      </div>
+
+      <ul id="penaltyList" class="penalty-list" aria-live="polite"></ul>
+      <div id="workspaceEmptyState" class="empty-state"></div>
+    </section>
+
+    <section class="panel" aria-labelledby="steuerung-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Steuerung</p>
+          <h2 id="steuerung-title">Aktionen</h2>
+        </div>
+
+        <div class="selection-actions">
+          <button id="resetButton" class="button button--secondary" type="button">Daten zuruecksetzen</button>
+        </div>
+      </div>
+
+      <div class="template-output">
+        <h3 class="template-output__title">Hinweise</h3>
+        <ul class="template-output__list">
+          <li>Plus klicken, um einen neuen Straf-Eintrag zu erstellen.</li>
+          <li>Checkbox markieren, wenn die Strafe abgegolten ist.</li>
+          <li>Erledigte Strafen werden optisch hervorgehoben.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <p>Sommerlager Strafenbuch</p>
+  </footer>
+
+  <dialog id="entryDialog" class="entry-dialog">
+    <form id="entryForm" class="entry-form" method="dialog" novalidate>
+      <h3>Neuen Eintrag erstellen</h3>
+
+      <label for="groupInput">Gruppe/Stufe/Sippe</label>
+      <input id="groupInput" name="group" type="text" maxlength="100" required>
+
+      <label for="dateInput">Wann</label>
+      <input id="dateInput" name="date" type="datetime-local" required>
+
+      <label for="incidentInput">Was wurde gemacht</label>
+      <textarea id="incidentInput" name="incident" rows="3" maxlength="500" required></textarea>
+
+      <label for="penaltyInput">Resultierende Strafe</label>
+      <textarea id="penaltyInput" name="penalty" rows="3" maxlength="500" required></textarea>
+
+      <div class="dialog-actions">
+        <button id="cancelDialogButton" class="button button--secondary" type="button">Abbrechen</button>
+        <button id="saveDialogButton" class="button button--primary" type="submit">Speichern</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="preference-toolbar preference-toolbar--mobile" aria-label="Anzeigeoptionen mobil">
+    <button id="themeModeButtonMobile" class="button button--secondary preference-button" type="button" data-action="theme" aria-pressed="false">
+      Design: System
+    </button>
+    <button id="contrastButtonMobile" class="button button--secondary preference-button" type="button" data-action="contrast" aria-pressed="false">
+      Kontrast: Normal
+    </button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
